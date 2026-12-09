@@ -6,9 +6,9 @@ build: the `wine-fex` packages.
 
 ## What it is
 
-- **Wine**: wine-staging 11.20, built natively for 64-bit ARM with ARM64EC support.
+- **Wine**: wine-staging 12.0-rc1, built natively for 64-bit ARM with ARM64EC support.
 - **FEX**: `libarm64ecfex.dll` and `libwow64fex.dll` from [FEX](https://github.com/FEX-Emu/FEX)
-  (FEX-2609, with two patches), which translate x86 code to ARM.
+  (FEX-2612, with two patches), which translate x86 code to ARM.
 
 Wine itself runs as native ARM code. FEX translates only the Windows program's own x86 code, inside
 the same process. The other approach, running a whole x86 Wine under an emulator such as box64, also
@@ -60,7 +60,7 @@ Seven Wine patches, all in
    passes them to FEX (below).
 
 Wine 11.19 needed an eighth patch, because it hung on the Pi's graphics driver as soon as a Windows
-program opened a window. Wine 11.20 fixes that itself.
+program opened a window. Wine 11.20 and later fix that themselves.
 
 Patches 4 to 6 are what iLok (PACE License Support) needs to install. Patch 7 and the FEX patches
 are what plugins protected by iLok, such as Neural DSP's, need to run.
