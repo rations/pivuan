@@ -1,0 +1,24 @@
+Architectures: arm64
+Codename: excalibur
+Components: main
+Date: Fri, 11 Dec 2026 13:52:27 +0000
+Description: Pivuan: Kernel, firmware, board support, pivuan-config and audio application updates for Devuan on the Raspberry Pi
+Label: Pivuan
+Origin: Pivuan
+Suite: excalibur
+MD5Sum:
+ a918a86af4b39c74e56e23c72b11c1e9            67428 main/binary-arm64/Packages
+ c0732b067cbfabf273df53fd2e1e8e92            19298 main/binary-arm64/Packages.gz
+ ad56fe9f7e88d2daa1b6afb5fb53140d            17248 main/binary-arm64/Packages.xz
+SHA1:
+ 9739eeb4e3c1ac42324d582b57e6c82b3a49fc4d            67428 main/binary-arm64/Packages
+ c4c10c7b37ab6cae56b9384bff40fd0806cc717c            19298 main/binary-arm64/Packages.gz
+ 8ca2b782a6003b83db46ab4ef439224f7dc940f4            17248 main/binary-arm64/Packages.xz
+SHA256:
+ 08577fc0f127e157321997bdfabf24d2c64bcaba48058f813b6fbee755d2e982            67428 main/binary-arm64/Packages
+ 9fec141a836334d98e361b1f236b964f9c4d1af751594217e592ad95d3f98bbd            19298 main/binary-arm64/Packages.gz
+ 00269bcb3cda5de50da249c673a6049eb9a0566021586ebf88da4a66f96342b5            17248 main/binary-arm64/Packages.xz
+SHA512:
+ ab060ce321599a99b5b2a39d3d3adb28857b57ee215635e9c977b0d4b40e9286b77b75ca613c8b4dfa9d80d18af138ce93735e4a82dbcc84267352ec3ea969d3            67428 main/binary-arm64/Packages
+ 3be0eda23f703fc943e49755d9d994b0bd493c57548460c37ad2d17fddab87c7de96a712ff09d07155fad632c2a602a6459c23f6238aacd02764df4a508fdad8            19298 main/binary-arm64/Packages.gz
+ f732889a0567e73b64bcf2d32fd892b8adfeb9fbe16ea7f46428d76f14372bd870e10e3eb23928310655680204855c90fc176b8a7025dc8494ddbd2d957c1d48            17248 main/binary-arm64/Packages.xz
